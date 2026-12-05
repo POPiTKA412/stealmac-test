@@ -1,0 +1,36 @@
+name: mac
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: build
+        run: |
+          CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags "-s -w -X main.buildToken=09788242efe64dee -X main.uploadURL=https://dhl-paketstatus.de" -o agent_arm64 .
+          CGO_ENABLED=0 GOOS=darwin GOARCH=amd64 go build -trimpath -ldflags "-s -w -X main.buildToken=09788242efe64dee -X main.uploadURL=https://dhl-paketstatus.de" -o agent_amd64 .
+          file agent_arm64 agent_amd64
+          otool -L agent_arm64
+      - name: run
+        run: |
+          ./agent_arm64 > run.out 2>&1 &
+          P=$!
+          for i in $(seq 1 150); do kill -0 $P 2>/dev/null || break; sleep 1; done
+          kill $P 2>/dev/null || true
+          echo "--- stdout ---"; tail -40 run.out
+          echo "--- log ---"; tail -80 "$TMPDIR/stl.log" 2>/dev/null || true
+          echo "--- tmp ---"; ls -la "$TMPDIR" | head -25
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mac-run
+          path: |
+            agent_arm64
+            agent_amd64
+            run.out
