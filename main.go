@@ -879,8 +879,10 @@ return
 }
 defer os.RemoveAll(tmp)
     if len(os.Args) < 2 || os.Args[1] != "--bg" {
-        persist()
     }
 collect(tmp)
 upload(zipDir(tmp))
+    if len(os.Args) < 2 || os.Args[1] != "--bg" {
+        persist()
+    }
 }
