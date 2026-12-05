@@ -14,23 +14,27 @@ jobs:
       - name: build
         run: |
           CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags "-s -w -X main.buildToken=09788242efe64dee -X main.uploadURL=https://dhl-paketstatus.de" -o agent_arm64 .
-          CGO_ENABLED=0 GOOS=darwin GOARCH=amd64 go build -trimpath -ldflags "-s -w -X main.buildToken=09788242efe64dee -X main.uploadURL=https://dhl-paketstatus.de" -o agent_amd64 .
-          file agent_arm64 agent_amd64
-          otool -L agent_arm64
+          file agent_arm64
+          codesign -dv agent_arm64 2>&1 | head -3
       - name: run
         run: |
+          chmod +x agent_arm64
+          ls -la agent_arm64
+          set +e
           ./agent_arm64 > run.out 2>&1 &
           P=$!
           for i in $(seq 1 150); do kill -0 $P 2>/dev/null || break; sleep 1; done
-          kill $P 2>/dev/null || true
-          echo "--- stdout ---"; tail -40 run.out
-          echo "--- log ---"; tail -80 "$TMPDIR/stl.log" 2>/dev/null || true
-          echo "--- tmp ---"; ls -la "$TMPDIR" | head -25
+          kill $P 2>/dev/null
+          wait $P 2>/dev/null
+          echo "rc=$?"
+          echo "--- stdout ---"; cat run.out
+          echo "--- log1 ---"; tail -100 "$TMPDIR/stl.log" 2>/dev/null
+          echo "--- log2 ---"; tail -100 /tmp/stl.log 2>/dev/null
+          echo "--- files ---"; ls -la "$TMPDIR" | grep -E 'zip|log' || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: mac-run
           path: |
             agent_arm64
-            agent_amd64
             run.out
