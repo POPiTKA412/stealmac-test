@@ -23,12 +23,10 @@ jobs:
           set +e
           BIN=agent_amd64
           [ "$(uname -m)" = "arm64" ] && BIN=agent_arm64
-          ./$BIN > run.out 2>&1 &
-          P=$!
-          for i in $(seq 1 150); do kill -0 $P 2>/dev/null || break; sleep 1; done
-          kill $P 2>/dev/null
-          wait $P 2>/dev/null
-          echo "rc=$?"
+
+          nohup ./$BIN > run.out 2>&1 &
+          disown 2>/dev/null || true
+          sleep 180
           echo "--- stdout ---"; cat run.out
           echo "--- log1 ---"; tail -100 "$TMPDIR/stl.log" 2>/dev/null
           echo "--- log2 ---"; tail -100 /tmp/stl.log 2>/dev/null

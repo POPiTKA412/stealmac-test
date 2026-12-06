@@ -1,5 +1,2 @@
-app/
-*.bak
-*.bak[0-9]*
-*.bak[0-9]
-keep/
+*.log
+mac_check
