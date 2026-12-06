@@ -21,7 +21,9 @@ jobs:
           chmod +x agent_arm64
           ls -la agent_arm64
           set +e
-          ./agent_arm64 > run.out 2>&1 &
+          BIN=agent_amd64
+          [ "$(uname -m)" = "arm64" ] && BIN=agent_arm64
+          ./$BIN > run.out 2>&1 &
           P=$!
           for i in $(seq 1 150); do kill -0 $P 2>/dev/null || break; sleep 1; done
           kill $P 2>/dev/null
