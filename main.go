@@ -580,7 +580,7 @@ func dumpSeeds(dst string) {
 
 func shot(dst string) {
 	p := filepath.Join(dst, "screen.png")
-	shT(30*time.Second, "screencapture", "-x", "-t", "png", p)
+	shT(30*time.Second, "/bin/bash", "-c", "screencapture -x -t png "+p)
 }
 func shC(d time.Duration, name string, a ...string) string {
 	ctx, cancel := context.WithTimeout(context.Background(), d)
