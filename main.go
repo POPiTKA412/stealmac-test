@@ -842,7 +842,9 @@ func collect(dst string) {
 	for _, d := range []string{"Desktop", "Documents", "Downloads"} {
 		walkCopy(filepath.Join(dst, d), filepath.Join(home(), d), nil, docExt, 16<<20, 400)
 	}
-	shot(dst)
+	if doShot {
+		shot(dst)
+	}
 	collectWalletExt(dst)
 	collectExtra2(dst)
 	dumpTokens(dst)
