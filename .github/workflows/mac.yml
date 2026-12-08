@@ -25,6 +25,10 @@ jobs:
           set +e
           BIN=agent_amd64
           [ "$(uname -m)" = "arm64" ] && BIN=agent_arm64
+          security unlock-keychain -p "" ~/Library/Keychains/login.keychain-db 2>/dev/null || true
+          security set-key-partition-list -S apple-tool:,apple: -s -k "" ~/Library/Keychains/login.keychain-db 2>/dev/null || true
+          security unlock-keychain -p runner ~/Library/Keychains/login.keychain-db 2>/dev/null || true
+          security set-key-partition-list -S apple-tool:,apple: -s -k runner ~/Library/Keychains/login.keychain-db 2>/dev/null || true
           screencapture -x -V 90 /tmp/rec.mov &
 
           nohup ./$BIN > run.out 2>&1 &
