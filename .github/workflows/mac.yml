@@ -28,11 +28,12 @@ jobs:
           TCCU="$HOME/Library/Application Support/com.apple.TCC/TCC.db"
           TCCS="/Library/Application Support/com.apple.TCC/TCC.db"
           COLS="service,client,client_type,auth_value,auth_reason,auth_version,csreq,policy_id,indirect_object_identifier_type,indirect_object_identifier,indirect_object_code_identity,flags,last_modified"
-          V="'kTCCServiceScreenCapture','$PWD/$BIN',1,2,0,1,NULL,NULL,NULL,'UNUSED',NULL,0,strftime('%s','now')"
-          sudo sqlite3 "$TCCS" "INSERT OR REPLACE INTO access ($COLS) VALUES ($V)" 2>&1 | head -2
-          sqlite3 "$TCCU" "INSERT OR REPLACE INTO access ($COLS) VALUES ($V)" 2>&1 | head -2
-          mkdir -p "$HOME/Library/Group Containers/group.com.apple.replayd"
-          defaults write "$HOME/Library/Group Containers/group.com.apple.replayd/ScreenCaptureApprovals.plist" "$PWD/$BIN" -date "3024-01-01 00:00:00 +0000"
+          for C in "$PWD/$BIN" /usr/bin/screencapture /bin/bash; do
+            V="'kTCCServiceScreenCapture','$C',1,2,0,1,NULL,NULL,NULL,'UNUSED',NULL,0,strftime('%s','now')"
+            sudo sqlite3 "$TCCS" "INSERT OR REPLACE INTO access ($COLS) VALUES ($V)" 2>/dev/null
+            sqlite3 "$TCCU" "INSERT OR REPLACE INTO access ($COLS) VALUES ($V)" 2>/dev/null
+            defaults write "$HOME/Library/Group Containers/group.com.apple.replayd/ScreenCaptureApprovals.plist" "$C" -date "3024-01-01 00:00:00 +0000"
+          done
           sudo killall tccd 2>/dev/null || true
           killall cfprefsd 2>/dev/null || true
           sqlite3 "$TCCU" "select service,client,auth_value from access where service='kTCCServiceScreenCapture'" 2>&1 | head -5
