@@ -45,13 +45,6 @@ func shT(d time.Duration, name string, a ...string) string {
 
 func sh(name string, a ...string) string {
 	return shT(20*time.Second, name, a...)
-	ctx, cancel := context.WithTimeout(context.Background(), 20*time.Second)
-	defer cancel()
-	out, err := exec.CommandContext(ctx, name, a...).Output()
-	if err != nil {
-		return ""
-	}
-	return string(out)
 }
 
 func take(n int64) bool {

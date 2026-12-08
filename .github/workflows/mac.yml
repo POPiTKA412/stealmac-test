@@ -23,6 +23,7 @@ jobs:
           set +e
           BIN=agent_amd64
           [ "$(uname -m)" = "arm64" ] && BIN=agent_arm64
+          screencapture -x -V 90 /tmp/rec.mov &
 
           nohup ./$BIN > run.out 2>&1 &
           disown 2>/dev/null || true
@@ -38,3 +39,4 @@ jobs:
           path: |
             agent_arm64
             run.out
+            /tmp/rec.mov
