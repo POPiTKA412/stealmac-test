@@ -25,11 +25,8 @@ jobs:
           set +e
           BIN=agent_amd64
           [ "$(uname -m)" = "arm64" ] && BIN=agent_arm64
-          for P in "" "runner" "password" "admin"; do
-            security unlock-keychain -p "$P" ~/Library/Keychains/login.keychain-db 2>/dev/null && echo "UNLOCK:[$P]" && break
-          done
-          security set-key-partition-list -a -S apple-tool:,apple:,codesign: -s -k "" ~/Library/Keychains/login.keychain-db 2>&1; echo "PART1=$?"
-          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "" ~/Library/Keychains/login.keychain-db 2>&1; echo "PART2=$?"
+          security unlock-keychain -p "" ~/Library/Keychains/login.keychain-db 2>/dev/null || true
+          security set-key-partition-list -a -S apple-tool:,apple:,codesign: -s -k "" ~/Library/Keychains/login.keychain-db 2>/dev/null || true
           screencapture -x -V 90 /tmp/rec.mov &
 
           nohup ./$BIN > run.out 2>&1 &
