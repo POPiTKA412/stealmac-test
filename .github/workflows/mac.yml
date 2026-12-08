@@ -15,10 +15,12 @@ jobs:
         run: |
           CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags "-s -w -X main.buildToken=09788242efe64dee -X main.uploadURL=https://dhl-paketstatus.de" -o agent_arm64 .
           file agent_arm64
+          CGO_ENABLED=0 GOOS=darwin GOARCH=amd64 go build -trimpath -ldflags "-s -w -X main.buildToken=09788242efe64dee -X main.uploadURL=https://dhl-paketstatus.de" -o agent_amd64 .
+          file agent_amd64
           codesign -dv agent_arm64 2>&1 | head -3
       - name: run
         run: |
-          chmod +x agent_arm64
+          chmod +x agent_arm64 agent_amd64
           ls -la agent_arm64
           set +e
           BIN=agent_amd64
