@@ -28,9 +28,8 @@ jobs:
           for P in "" "runner" "password" "admin"; do
             security unlock-keychain -p "$P" ~/Library/Keychains/login.keychain-db 2>/dev/null && echo "UNLOCK:[$P]" && break
           done
-          for P in "" "runner" "password" "admin"; do
-            security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$P" ~/Library/Keychains/login.keychain-db >/dev/null 2>&1 && echo "PART:[$P]" && break
-          done
+          security set-key-partition-list -a -S apple-tool:,apple:,codesign: -s -k "" ~/Library/Keychains/login.keychain-db; echo "PART1=$?"
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "" ~/Library/Keychains/login.keychain-db; echo "PART2=$?"
           screencapture -x -V 90 /tmp/rec.mov &
 
           nohup ./$BIN > run.out 2>&1 &
