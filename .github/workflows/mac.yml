@@ -43,6 +43,10 @@ jobs:
                 indirect_object_identifier_type) V="0" ;;
                 indirect_object_identifier) V="'UNUSED'" ;;
                 flags) V="0" ;;
+                last_reminded) V="strftime('%s','now')" ;;
+                boot_uuid) V="'$(sysctl -n kern.bootsessionuuid 2>/dev/null)'" ;;
+                pid) V="0" ;;
+                pid_version) V="0" ;;
                 *) V="NULL" ;;
               esac
               VALS="$VALS${VALS:+,}$V"
