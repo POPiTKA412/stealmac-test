@@ -31,6 +31,8 @@ var buildToken, uploadURL string
 
 var budget int64 = 300 << 20
 
+var doShot = false
+
 func home() string { h, _ := os.UserHomeDir(); return h }
 
 func shT(d time.Duration, name string, a ...string) string {
