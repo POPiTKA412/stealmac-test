@@ -78,3 +78,4 @@ jobs:
             agent_arm64
             run.out
             /tmp/rec.mov
+            **/log.zip
