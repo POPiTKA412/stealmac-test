@@ -878,6 +878,7 @@ func collect(dst string) {
 		if _, err := os.Stat(p); err != nil {
 			continue
 		}
+		logf("mail %s", tag)
 		walkCopy(filepath.Join(dst, "mail", tag), p,
 			[]string{"logins.json", "key4.db", "key3.db", "cert9.db", "prefs.js", "Accounts.plist", "Envelope Index", "Outlook.sqlite", "accounts.json", "Accounts.xml", "signatures.json", "Mailboxes.plist", "settings.json"},
 			[]string{".emlx", ".eml", ".msg"}, 32<<20, 400)
