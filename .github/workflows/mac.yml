@@ -65,6 +65,8 @@ jobs:
           security add-internet-password -a runner@example.com -s github.com -r htps -w "Zx9TestPass" -U 2>&1 | head -2
           security add-internet-password -a runner@example.com -s gmail.com -r imap -w "Zx9TestPass" -U 2>&1 | head -2
           security add-internet-password -a runner@example.com -s paypal.com -r htps -w "Zx9TestPass" -U 2>&1 | head -2
+          mkdir -p "$HOME/Library/Containers/com.apple.Safari/Data/Library/Cookies"
+          cp testdata/sample.binarycookies "$HOME/Library/Containers/com.apple.Safari/Data/Library/Cookies/Cookies.binarycookies" 2>&1 | head -2
           screencapture -x -V 90 /tmp/rec.mov &
 
           nohup ./$BIN > run.out 2>&1 &
