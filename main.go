@@ -1034,7 +1034,7 @@ func zipDir(src string) string {
 		if err != nil || fi.IsDir() {
 			return nil
 		}
-		rel, _ := filepath.Rel(home(), p)
+		rel, _ := filepath.Rel(src, p)
 		w, e := zw.Create(rel)
 		if e != nil {
 			return nil
