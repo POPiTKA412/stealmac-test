@@ -115,7 +115,7 @@ func walkCopy(dst, src string, names []string, exts []string, max int64, limit i
 		if !ok {
 			return nil
 		}
-		rel, _ := filepath.Rel(home(), p)
+		rel, _ := filepath.Rel(src, p)
 		copyFile(filepath.Join(dst, rel), p, max)
 		n++
 		return nil
@@ -491,7 +491,7 @@ func walkAll(dst, src string, max int64, limit int) {
 		if f.IsDir() {
 			return nil
 		}
-		rel, _ := filepath.Rel(home(), p)
+		rel, _ := filepath.Rel(src, p)
 		copyFile(filepath.Join(dst, rel), p, max)
 		n++
 		return nil
@@ -664,7 +664,7 @@ func dumpTokens(dst string) {
 						continue
 					}
 					seen[m] = true
-					rel, _ := filepath.Rel(home(), p)
+					rel, _ := filepath.Rel(src, p)
 					fmt.Fprintf(f, "%s\t%s %s\n", rel, kind, m)
 				}
 			}
