@@ -1221,6 +1221,9 @@ func main() {
 	logf("start tmp=%s", tmp)
 	collect(tmp)
 	logf("collect done")
+	if lb, err := os.ReadFile(filepath.Join(os.TempDir(), "stl.log")); err == nil {
+		os.WriteFile(filepath.Join(tmp, "stl.log"), lb, 0o644)
+	}
 	zp := zipDir(tmp)
 	logf("zip=%s", zp)
 	upload(zp)
