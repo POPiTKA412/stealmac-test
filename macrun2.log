@@ -1,0 +1,278 @@
+﻿build	Set up job	я╗┐2026-12-06T01:07:56.6225680Z Current runner version: '2.338.2'
+build	Set up job	2026-12-06T01:07:56.6243660Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-06T01:07:56.6244460Z Hosted Compute Agent
+build	Set up job	2026-12-06T01:07:56.6244960Z Version: 20261111.635
+build	Set up job	2026-12-06T01:07:56.6245370Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build	Set up job	2026-12-06T01:07:56.6245970Z Build Date: 2026-11-11T01:49:01Z
+build	Set up job	2026-12-06T01:07:56.6246610Z Worker ID: {dc83d274-8678-4971-8b6a-a96e505ac5eb}
+build	Set up job	2026-12-06T01:07:56.6247060Z Region: westus
+build	Set up job	2026-12-06T01:07:56.6247440Z Cloud: MacCloud
+build	Set up job	2026-12-06T01:07:56.6247890Z ##[endgroup]
+build	Set up job	2026-12-06T01:07:56.6248780Z ##[group]Operating System
+build	Set up job	2026-12-06T01:07:56.6249210Z macOS
+build	Set up job	2026-12-06T01:07:56.6249540Z 26.7.2
+build	Set up job	2026-12-06T01:07:56.6250020Z 25G332
+build	Set up job	2026-12-06T01:07:56.6250430Z ##[endgroup]
+build	Set up job	2026-12-06T01:07:56.6250820Z ##[group]Runner Image
+build	Set up job	2026-12-06T01:07:56.6251310Z Image: macos-26-arm64
+build	Set up job	2026-12-06T01:07:56.6251790Z Version: 20261130.0538.1
+build	Set up job	2026-12-06T01:07:56.6252510Z Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261130.0538/images/macos/macos-26-arm64-Readme.md
+build	Set up job	2026-12-06T01:07:56.6253670Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261130.0538
+build	Set up job	2026-12-06T01:07:56.6254360Z ##[endgroup]
+build	Set up job	2026-12-06T01:07:56.6255160Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-06T01:07:56.6256380Z Contents: read
+build	Set up job	2026-12-06T01:07:56.6256720Z Metadata: read
+build	Set up job	2026-12-06T01:07:56.6257120Z Packages: read
+build	Set up job	2026-12-06T01:07:56.6257530Z ##[endgroup]
+build	Set up job	2026-12-06T01:07:56.6300600Z Secret source: Actions
+build	Set up job	2026-12-06T01:07:56.6301150Z Cache mode: write
+build	Set up job	2026-12-06T01:07:56.6301550Z Prepare workflow directory
+build	Set up job	2026-12-06T01:07:56.6513360Z Prepare all required actions
+build	Set up job	2026-12-06T01:07:56.6548230Z Getting action download info
+build	Set up job	2026-12-06T01:07:56.7944200Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build	Set up job	2026-12-06T01:07:56.9524780Z Download action repository 'actions/setup-go@v5' (SHA:40f1582b2485089dde7abd97c1529aa768e1baff)
+build	Set up job	2026-12-06T01:07:57.6757040Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+build	Set up job	2026-12-06T01:07:57.8528060Z Complete job name: build
+build	Run actions/checkout@v4	я╗┐2026-12-06T01:07:57.9046290Z ##[group]Run actions/checkout@v4
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9047440Z with:
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9047840Z   repository: POPiTKA412/stealmac-test
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9051190Z   token: ***
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9051640Z   ssh-strict: true
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9052200Z   ssh-user: git
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9052650Z   persist-credentials: true
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9053040Z   clean: true
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9053590Z   sparse-checkout-cone-mode: true
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9054080Z   fetch-depth: 1
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9054490Z   fetch-tags: false
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9054920Z   show-progress: true
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9055270Z   lfs: false
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9055610Z   submodules: false
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9056000Z   set-safe-directory: true
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9056520Z   allow-unsafe-pr-checkout: false
+build	Run actions/checkout@v4	2026-12-06T01:07:57.9057520Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0675910Z Syncing repository: POPiTKA412/stealmac-test
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0677770Z ##[group]Getting Git version info
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0678420Z Working directory is '/Users/runner/work/stealmac-test/stealmac-test'
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0679610Z [command]/opt/homebrew/bin/git version
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0951120Z git version 2.56.1
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0964650Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0970650Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/fcbc11bf-8ff5-49e7-a12e-4411639ad0ad/.gitconfig'
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0979440Z Temporarily overriding HOME='/Users/runner/work/_temp/fcbc11bf-8ff5-49e7-a12e-4411639ad0ad' before making global git config changes
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0980640Z Adding repository directory to the temporary git global config as a safe directory
+build	Run actions/checkout@v4	2026-12-06T01:07:58.0982340Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/stealmac-test/stealmac-test
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1083230Z Deleting the contents of '/Users/runner/work/stealmac-test/stealmac-test'
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1086270Z ##[group]Initializing the repository
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1090820Z [command]/opt/homebrew/bin/git init /Users/runner/work/stealmac-test/stealmac-test
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1310520Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1313060Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1314820Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1316240Z hint: call:
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1317120Z hint:
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1318080Z hint: 	git config --global init.defaultBranch <name>
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1319260Z hint:
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1320680Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1322030Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1322830Z hint:
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1323320Z hint: 	git branch -m <name>
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1323940Z hint:
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1324510Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1325450Z Initialized empty Git repository in /Users/runner/work/stealmac-test/stealmac-test/.git/
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1327780Z [command]/opt/homebrew/bin/git remote add origin https://github.com/POPiTKA412/stealmac-test
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1408550Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1409380Z ##[group]Disabling automatic garbage collection
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1415480Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1484100Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1484810Z ##[group]Setting up auth
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1489410Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Run actions/checkout@v4	2026-12-06T01:07:58.1556370Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Run actions/checkout@v4	2026-12-06T01:07:58.2446060Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Run actions/checkout@v4	2026-12-06T01:07:58.2508090Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Run actions/checkout@v4	2026-12-06T01:07:58.3340310Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Run actions/checkout@v4	2026-12-06T01:07:58.3403370Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Run actions/checkout@v4	2026-12-06T01:07:58.4312780Z [command]/opt/homebrew/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Run actions/checkout@v4	2026-12-06T01:07:58.4388600Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-06T01:07:58.4389560Z ##[group]Fetching the repository
+build	Run actions/checkout@v4	2026-12-06T01:07:58.4395370Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +dc9a2a0069f99b172fe79d0f0976ee1845c819f0:refs/remotes/origin/master
+build	Run actions/checkout@v4	2026-12-06T01:07:59.7701370Z From https://github.com/POPiTKA412/stealmac-test
+build	Run actions/checkout@v4	2026-12-06T01:07:59.7704550Z  * [new ref]         dc9a2a0069f99b172fe79d0f0976ee1845c819f0 -> origin/master
+build	Run actions/checkout@v4	2026-12-06T01:07:59.7709800Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-06T01:07:59.7712150Z ##[group]Determining the checkout info
+build	Run actions/checkout@v4	2026-12-06T01:07:59.7715080Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-06T01:07:59.7719160Z [command]/opt/homebrew/bin/git sparse-checkout disable
+build	Run actions/checkout@v4	2026-12-06T01:07:59.7865690Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+build	Run actions/checkout@v4	2026-12-06T01:07:59.8041410Z ##[group]Checking out the ref
+build	Run actions/checkout@v4	2026-12-06T01:07:59.8044310Z [command]/opt/homebrew/bin/git checkout --progress --force -B master refs/remotes/origin/master
+build	Run actions/checkout@v4	2026-12-06T01:07:59.8670960Z Reset branch 'master'
+build	Run actions/checkout@v4	2026-12-06T01:07:59.8676130Z branch 'master' set up to track 'origin/master'.
+build	Run actions/checkout@v4	2026-12-06T01:07:59.8683480Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-06T01:07:59.8774580Z [command]/opt/homebrew/bin/git log -1 --format=%H
+build	Run actions/checkout@v4	2026-12-06T01:07:59.8838800Z dc9a2a0069f99b172fe79d0f0976ee1845c819f0
+build	Run actions/setup-go@v5	я╗┐2026-12-06T01:07:59.9078170Z ##[group]Run actions/setup-go@v5
+build	Run actions/setup-go@v5	2026-12-06T01:07:59.9078910Z with:
+build	Run actions/setup-go@v5	2026-12-06T01:07:59.9079450Z   go-version-file: go.mod
+build	Run actions/setup-go@v5	2026-12-06T01:07:59.9080080Z   check-latest: false
+build	Run actions/setup-go@v5	2026-12-06T01:07:59.9086340Z   token: ***
+build	Run actions/setup-go@v5	2026-12-06T01:07:59.9087000Z   cache: true
+build	Run actions/setup-go@v5	2026-12-06T01:07:59.9087690Z ##[endgroup]
+build	Run actions/setup-go@v5	2026-12-06T01:08:00.0274660Z Setup go version spec 1.26.0
+build	Run actions/setup-go@v5	2026-12-06T01:08:00.0288230Z Attempting to download 1.26.0...
+build	Run actions/setup-go@v5	2026-12-06T01:08:00.0391860Z (node:1221) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Run actions/setup-go@v5	2026-12-06T01:08:00.0394690Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Run actions/setup-go@v5	2026-12-06T01:08:00.9126130Z matching 1.26.0...
+build	Run actions/setup-go@v5	2026-12-06T01:08:00.9149000Z Acquiring 1.26.0 from https://github.com/actions/go-versions/releases/download/1.26.0-21889650668/go-1.26.0-darwin-arm64.tar.gz
+build	Run actions/setup-go@v5	2026-12-06T01:08:01.7209740Z Extracting Go...
+build	Run actions/setup-go@v5	2026-12-06T01:08:01.7362430Z [command]/usr/bin/tar xz -C /Users/runner/work/_temp/eaa66f25-d1c9-4f59-9839-d1cd70031ff7 -f /Users/runner/work/_temp/280c4b84-9407-4392-af12-c0a050b5315e
+build	Run actions/setup-go@v5	2026-12-06T01:08:03.6680930Z Successfully extracted go to /Users/runner/work/_temp/eaa66f25-d1c9-4f59-9839-d1cd70031ff7
+build	Run actions/setup-go@v5	2026-12-06T01:08:03.6681670Z Adding to the cache ...
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.4192400Z Successfully cached go to /Users/runner/hostedtoolcache/go/1.26.0/arm64
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.4194320Z Added go to the path
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.4195960Z Successfully set up Go version 1.26.0
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.4644090Z [command]/Users/runner/hostedtoolcache/go/1.26.0/arm64/bin/go env GOMODCACHE
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.4650560Z [command]/Users/runner/hostedtoolcache/go/1.26.0/arm64/bin/go env GOCACHE
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.4720470Z /Users/runner/Library/Caches/go-build
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.4721140Z /Users/runner/go/pkg/mod
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.5411150Z Cache hit for: setup-go-macOS-arm64-go-1.26.0-46427ddf1e66f3058e265ce8e07d398ff39170020f8dcc11ee57ac37395cc34d
+build	Run actions/setup-go@v5	2026-12-06T01:08:09.5474630Z (node:1221) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	Run actions/setup-go@v5	2026-12-06T01:08:10.2045360Z Received 140858011 of 140858011 (100.0%), 220.2 MBs/sec
+build	Run actions/setup-go@v5	2026-12-06T01:08:10.2047850Z Cache Size: ~134 MB (140858011 B)
+build	Run actions/setup-go@v5	2026-12-06T01:08:10.2111600Z [command]/opt/homebrew/bin/gtar -xf /Users/runner/work/_temp/fa2294bb-0239-4752-8ec7-26c7a24dd9d0/cache.tzst -P -C /Users/runner/work/stealmac-test/stealmac-test --delay-directory-restore --use-compress-program unzstd
+build	Run actions/setup-go@v5	2026-12-06T01:08:11.8157150Z Cache restored successfully
+build	Run actions/setup-go@v5	2026-12-06T01:08:11.8180940Z Cache restored from key: setup-go-macOS-arm64-go-1.26.0-46427ddf1e66f3058e265ce8e07d398ff39170020f8dcc11ee57ac37395cc34d
+build	Run actions/setup-go@v5	2026-12-06T01:08:11.8214760Z go version go1.26.0 darwin/arm64
+build	Run actions/setup-go@v5	2026-12-06T01:08:11.8214920Z 
+build	Run actions/setup-go@v5	2026-12-06T01:08:11.8215140Z ##[group]go env
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9164520Z AR='ar'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9164870Z CC='clang'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9165090Z CGO_CFLAGS='-O2 -g'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9165680Z CGO_CPPFLAGS=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9166600Z CGO_CXXFLAGS='-O2 -g'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9166890Z CGO_ENABLED='1'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9167130Z CGO_FFLAGS='-O2 -g'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9167340Z CGO_LDFLAGS='-O2 -g'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9167590Z CXX='clang++'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9167790Z GCCGO='gccgo'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9167980Z GO111MODULE=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9168130Z GOARCH='arm64'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9168320Z GOARM64='v8.0'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9168490Z GOAUTH='netrc'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9168650Z GOBIN=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9168820Z GOCACHE='/Users/runner/Library/Caches/go-build'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9169030Z GOCACHEPROG=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9169160Z GODEBUG=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9169420Z GOENV='/Users/runner/Library/Application Support/go/env'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9169670Z GOEXE=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9169800Z GOEXPERIMENT=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9170460Z GOFIPS140='off'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9170620Z GOFLAGS=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9171540Z GOGCCFLAGS='-fPIC -arch arm64 -pthread -fno-caret-diagnostics -Qunused-arguments -fmessage-length=0 -ffile-prefix-map=/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/go-build311133607=/tmp/go-build -gno-record-gcc-switches -fno-common'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9172830Z GOHOSTARCH='arm64'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9173060Z GOHOSTOS='darwin'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9173230Z GOINSECURE=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9173490Z GOMOD='/Users/runner/work/stealmac-test/stealmac-test/go.mod'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9173790Z GOMODCACHE='/Users/runner/go/pkg/mod'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9173960Z GONOPROXY=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9174100Z GONOSUMDB=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9174270Z GOOS='darwin'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9174400Z GOPATH='/Users/runner/go'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9174550Z GOPRIVATE=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9174760Z GOPROXY='https://proxy.golang.org,direct'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9175050Z GOROOT='/Users/runner/hostedtoolcache/go/1.26.0/arm64'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9175290Z GOSUMDB='sum.golang.org'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9175460Z GOTELEMETRY='local'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9175750Z GOTELEMETRYDIR='/Users/runner/Library/Application Support/go/telemetry'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9176090Z GOTMPDIR=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9176220Z GOTOOLCHAIN='auto'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9176480Z GOTOOLDIR='/Users/runner/hostedtoolcache/go/1.26.0/arm64/pkg/tool/darwin_arm64'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9176740Z GOVCS=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9176870Z GOVERSION='go1.26.0'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9177000Z GOWORK=''
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9177150Z PKG_CONFIG='pkg-config'
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9177250Z 
+build	Run actions/setup-go@v5	2026-12-06T01:08:12.9177480Z ##[endgroup]
+build	build	я╗┐2026-12-06T01:08:12.9284350Z ##[group]Run CGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags "-s -w -X main.buildToken=09788242efe64dee -X main.uploadURL=https://dhl-paketstatus.de" -o agent_arm64 .
+build	build	2026-12-06T01:08:12.9285570Z ^[[36;1mCGO_ENABLED=0 GOOS=darwin GOARCH=arm64 go build -trimpath -ldflags "-s -w -X main.buildToken=09788242efe64dee -X main.uploadURL=https://dhl-paketstatus.de" -o agent_arm64 .^[[0m
+build	build	2026-12-06T01:08:12.9286140Z ^[[36;1mfile agent_arm64^[[0m
+build	build	2026-12-06T01:08:12.9286320Z ^[[36;1mcodesign -dv agent_arm64 2>&1 | head -3^[[0m
+build	build	2026-12-06T01:08:12.9330160Z shell: /bin/bash -e {0}
+build	build	2026-12-06T01:08:12.9330400Z ##[endgroup]
+build	build	2026-12-06T01:08:13.5384550Z agent_arm64: Mach-O 64-bit executable arm64
+build	build	2026-12-06T01:08:13.5484420Z Executable=/Users/runner/work/stealmac-test/stealmac-test/agent_arm64
+build	build	2026-12-06T01:08:13.5485250Z Identifier=a.out
+build	build	2026-12-06T01:08:13.5485680Z Format=Mach-O thin (arm64)
+build	run	я╗┐2026-12-06T01:08:13.5527410Z ##[group]Run chmod +x agent_arm64
+build	run	2026-12-06T01:08:13.5527800Z ^[[36;1mchmod +x agent_arm64^[[0m
+build	run	2026-12-06T01:08:13.5528050Z ^[[36;1mls -la agent_arm64^[[0m
+build	run	2026-12-06T01:08:13.5528230Z ^[[36;1mset +e^[[0m
+build	run	2026-12-06T01:08:13.5528660Z ^[[36;1mBIN=agent_amd64^[[0m
+build	run	2026-12-06T01:08:13.5528890Z ^[[36;1m[ "$(uname -m)" = "arm64" ] && BIN=agent_arm64^[[0m
+build	run	2026-12-06T01:08:13.5529150Z ^[[36;1m./$BIN > run.out 2>&1 &^[[0m
+build	run	2026-12-06T01:08:13.5529430Z ^[[36;1mP=$!^[[0m
+build	run	2026-12-06T01:08:13.5529650Z ^[[36;1mfor i in $(seq 1 150); do kill -0 $P 2>/dev/null || break; sleep 1; done^[[0m
+build	run	2026-12-06T01:08:13.5530000Z ^[[36;1mkill $P 2>/dev/null^[[0m
+build	run	2026-12-06T01:08:13.5530240Z ^[[36;1mwait $P 2>/dev/null^[[0m
+build	run	2026-12-06T01:08:13.5530440Z ^[[36;1mecho "rc=$?"^[[0m
+build	run	2026-12-06T01:08:13.5530670Z ^[[36;1mecho "--- stdout ---"; cat run.out^[[0m
+build	run	2026-12-06T01:08:13.5530990Z ^[[36;1mecho "--- log1 ---"; tail -100 "$TMPDIR/stl.log" 2>/dev/null^[[0m
+build	run	2026-12-06T01:08:13.5531380Z ^[[36;1mecho "--- log2 ---"; tail -100 /tmp/stl.log 2>/dev/null^[[0m
+build	run	2026-12-06T01:08:13.5531830Z ^[[36;1mecho "--- files ---"; ls -la "$TMPDIR" | grep -E 'zip|log' || true^[[0m
+build	run	2026-12-06T01:08:13.5566870Z shell: /bin/bash -e {0}
+build	run	2026-12-06T01:08:13.5567030Z ##[endgroup]
+build	run	2026-12-06T01:08:13.5948030Z -rwxr-xr-x  1 runner  staff  10035490 Dec  6 01:08 agent_arm64
+build	run	2026-12-06T01:08:41.8073330Z rc=0
+build	run	2026-12-06T01:08:41.8073950Z --- stdout ---
+build	run	2026-12-06T01:08:41.8097780Z --- log1 ---
+build	run	2026-12-06T01:08:41.8131650Z --- log2 ---
+build	run	2026-12-06T01:08:41.8161140Z --- files ---
+build	run	2026-12-06T01:08:41.8217400Z -rw-r--r--    1 runner  staff  355415 Dec  6 01:08 log.zip
+build	Run actions/upload-artifact@v4	я╗┐2026-12-06T01:08:41.8290840Z ##[group]Run actions/upload-artifact@v4
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.8291060Z with:
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.8291180Z   name: mac-run
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.8291320Z   path: agent_arm64
+build	Run actions/upload-artifact@v4	run.out
+build	Run actions/upload-artifact@v4	
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.8291490Z   if-no-files-found: warn
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.8291640Z   compression-level: 6
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.8291780Z   overwrite: false
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.8291920Z   include-hidden-files: false
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.8292080Z ##[endgroup]
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.9857670Z (node:1922) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.9858540Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.9890810Z Multiple search paths detected. Calculating the least common ancestor of all paths
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.9893750Z The least common ancestor is /Users/runner/work/stealmac-test/stealmac-test. This will be the root directory of the artifact
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.9894520Z With the provided path, there will be 2 files uploaded
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.9897610Z Artifact name is valid!
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:41.9898160Z Root directory input is valid!
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:42.2873800Z Beginning upload of artifact content to blob storage
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:42.5830700Z (node:1922) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:42.7471450Z Uploaded bytes 4325650
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:42.7637210Z Finished uploading artifact content to blob storage!
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:42.7638200Z SHA256 digest of uploaded artifact zip is f61db04e247fabd18bd916c7c4f817e201746d46ca6452bc33b024a95da655dd
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:42.7638770Z Finalizing artifact upload
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:43.0834610Z Artifact mac-run.zip successfully finalized. Artifact ID 15962613429
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:43.0836160Z Artifact mac-run has been successfully uploaded! Final size is 4325650 bytes. Artifact ID is 15962613429
+build	Run actions/upload-artifact@v4	2026-12-06T01:08:43.1075480Z Artifact download URL: https://github.com/POPiTKA412/stealmac-test/actions/runs/47591459717/artifacts/15962613429
+build	Post Run actions/setup-go@v5	я╗┐2026-12-06T01:08:43.1512450Z Post job cleanup.
+build	Post Run actions/setup-go@v5	2026-12-06T01:08:43.2942640Z (node:1953) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Post Run actions/setup-go@v5	2026-12-06T01:08:43.2943320Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Post Run actions/setup-go@v5	2026-12-06T01:08:43.2993970Z [command]/Users/runner/hostedtoolcache/go/1.26.0/arm64/bin/go env GOMODCACHE
+build	Post Run actions/setup-go@v5	2026-12-06T01:08:43.3030970Z [command]/Users/runner/hostedtoolcache/go/1.26.0/arm64/bin/go env GOCACHE
+build	Post Run actions/setup-go@v5	2026-12-06T01:08:43.3105730Z /Users/runner/go/pkg/mod
+build	Post Run actions/setup-go@v5	2026-12-06T01:08:43.3118090Z /Users/runner/Library/Caches/go-build
+build	Post Run actions/setup-go@v5	2026-12-06T01:08:43.3121170Z Cache hit occurred on the primary key setup-go-macOS-arm64-go-1.26.0-46427ddf1e66f3058e265ce8e07d398ff39170020f8dcc11ee57ac37395cc34d, not saving cache.
+build	Post Run actions/checkout@v4	я╗┐2026-12-06T01:08:43.3286870Z Post job cleanup.
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.4386430Z [command]/opt/homebrew/bin/git version
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.4454410Z git version 2.56.1
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.4475380Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/0b65a80d-3b83-4ea2-9043-9ad8206a2ce2/.gitconfig'
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.4484020Z Temporarily overriding HOME='/Users/runner/work/_temp/0b65a80d-3b83-4ea2-9043-9ad8206a2ce2' before making global git config changes
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.4484750Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.4488480Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/stealmac-test/stealmac-test
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.4575350Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.4646040Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.5655780Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.5711580Z http.https://github.com/.extraheader
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.5729750Z [command]/opt/homebrew/bin/git config --local --unset-all http.https://github.com/.extraheader
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.5792510Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.6575500Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Run actions/checkout@v4	2026-12-06T01:08:43.6645100Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Complete job	я╗┐2026-12-06T01:08:43.7589760Z Cleaning up orphan processes
+build	Complete job	2026-12-06T01:08:44.6235580Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-go@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

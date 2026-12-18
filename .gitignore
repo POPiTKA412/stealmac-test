@@ -1,2 +1,7 @@
-*.log
-mac_check
+﻿m64
+m64amd
+mac_arm64
+mac_amd64
+out_arm64
+out_amd64
+*.exe
